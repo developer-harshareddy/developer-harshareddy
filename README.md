@@ -67,9 +67,10 @@ A locally running AI-powered fintech assistant demonstrating conversational AI, 
 
 ## 📫 Connect With Me
 
-- GitHub: [@developer-harshareddy](https://github.com/developer-harshareddy)
 - Email: harshareddy.pitta@gmail.com
-- 
+- GitHub: [@developer-harshareddy](https://github.com/developer-harshareddy)
+- LinkedIn: [Harsha Reddy](https://www.linkedin.com/in/harsha-reddy-85b107263/)
+
 ---
 
 *Continuously learning, building, and improving software engineering skills.*
