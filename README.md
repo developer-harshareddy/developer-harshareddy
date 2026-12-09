@@ -1,10 +1,12 @@
 # Hi, I'm Harsha Reddy 👋
 
-### Java Backend Developer | FinTech | AI Engineering
+### Java Full Stack Developer | Java | Spring Boot | Angular | Python | AI Engineering
 
-I'm a software developer with 3+ years of experience in fintech application development, specializing in Java backend development and financial technology integrations.
+Java Full Stack Developer with 3+ years of fintech application development experience, including frontend development with Angular, Java backend development, payment integrations, and enterprise application modernization.
 
-I'm also expanding my expertise in Python, Generative AI, Agentic AI, and Retrieval-Augmented Generation (RAG), with a focus on building practical AI-powered applications.
+Experienced in developing fintech modules from scratch using Java 8, migrating enterprise applications to Java 21, and working with payment systems including FedNow, RTP, and ACH/NACHA.
+
+Currently expanding my expertise in Python, Generative AI, Agentic AI, and RAG by building practical AI-powered applications.
 
 ## 🛠️ Technical Skills
 
